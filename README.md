@@ -123,12 +123,6 @@ Measured end-to-end (full CLI process launch + PDF parse + output write, median 
 | **Windows x64** | [Paperbat-x64.7z](../../releases) | Run installer → launch Paperbat |
 | **Linux x64** | [paperbat-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 
-Every release includes `SHA256SUMS.txt`. Verify your Windows download in PowerShell:
-
-```powershell
-Get-FileHash .\Paperbat_1.1.3_x64-setup.exe -Algorithm SHA256
-```
-
 ---
 
 ## AI Agents (22-Tool Stdio MCP Server)
